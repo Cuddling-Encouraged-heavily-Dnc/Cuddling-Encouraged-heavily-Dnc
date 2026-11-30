@@ -15,7 +15,7 @@
 
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ca2b4597-210b-4e18-9657-cf2a042e4813" /> <img width="37" height="17" alt="image" src="https://github.com/user-attachments/assets/b1d8083f-f263-45b3-bf6d-0ea1cda41bc4" /> <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/ca2b4597-210b-4e18-9657-cf2a042e4813" />
 
-$$\color{#e1bef7}\Large\textsf{Double of my fictionkins PLEASE DNI, Iwec at all times and mind your words with me as i am sensitive and i apologize for it.}$$
+$$\color{#e1bef7}\Large\textsf{Double of my fictionkins PLEASE DNI, Iwec at all times and mind your words with me as i am sensitive, we apologize for it}$$
 <img width="50" height="23" alt="image" src="https://github.com/user-attachments/assets/65d1b9bf-4011-4015-86c7-8340efedf32e" />
 $$\color{#e1bef7}\Large\textsf{Basically ALWAYS offtab, Please Whisper to interact Unless i have a type of 'DNI' on}$$ <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1dc2d049-2e82-45a1-9b3b-1f5fddb0a058" />
 $$\color{#470084}\Large\textsf{I struggle with approaching first and messaging first, But if we get comfortable enough we will talk way often.}$$
