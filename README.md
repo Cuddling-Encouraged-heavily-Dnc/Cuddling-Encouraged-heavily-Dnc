@@ -1,8 +1,5 @@
 <img width="1095" height="200" alt="image" src="https://github.com/user-attachments/assets/9e244603-b257-4b01-aa77-e52aaf108c49" />
 
-<p align="center">
-  <img src="https://deno.dev" alt="Oh!" />
-</p>
 
 
 
