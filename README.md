@@ -45,7 +45,7 @@ $$\color{#9e48ff}\Large\textsf{Aubree , Hailey , 1x1x1x1 Irl + fictionkin/FullFi
   
 WORK IN PROGRESS PLEASE WAIT
 
-$\href{[https://github.com](https://github.com/EucaxxRepeat)}{\color{#8A2BE2}\textbf{Gay furry}}$
+
   
 </p>
 
