@@ -10,6 +10,10 @@
 
 
 
+<p <p align="center">
+  <a href="https://ihasaaubreelulz.straw.page/"><b> Strawpage <3 . Send me Drawings !! </b></a>
+</p>
+
 <details align="center">
 <summary>$\color{#9e48ff}\large\textbf{૮₍⑅˶• ▿ •˶⑅₎ა}$</summary>
 
