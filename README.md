@@ -38,13 +38,16 @@ $$\color{#9e48ff}\Large\textsf{Aubree , Hailey , 1x1x1x1 Irl + fictionkin/FullFi
 
 <img width="1095" height="1000" alt="image" src="https://github.com/user-attachments/assets/7fda902a-221c-4647-91e6-28c5492e0e40" />
 
+
 <details align="center">
 <summary>$\color{#9e48ff}\large\textbf{I LOVE YOU GUYS SO MUCH!!!!! THANK YOU FOR EVERYTHING!!!!}$</summary>
 
 <p align="center">
   
 WORK IN PROGRESS PLEASE WAIT
-
+<p align="center">
+  <a href="[https://github.com](https://github.com/EucaxxRepeat)"><b>Gay</b></a>
+</p>
   
 </p>
 
