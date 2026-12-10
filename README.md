@@ -40,7 +40,13 @@ $$\color{#9e48ff}\Large\textsf{Aubree , Hailey , 1x1x1x1 Irl + fictionkin/FullFi
 $$\color{#9e48ff}\Large\textsf{Please, PLEASE treat us like our fiction kins n Their lore. especially Aubree.  }$$
 
 
+
+
 <img width="1280" height="161" alt="image" src="https://github.com/user-attachments/assets/f7e3f798-7361-43a5-93d0-119e27a19a56" />
+
+<p <p align="center">
+  <a href="https://github.com//Bunny-town"><b> Ი︵𐑼 Thank you Bunny! </b></a>
+</p>
 
 <img width="1095" height="1000" alt="image" src="https://github.com/user-attachments/assets/7fda902a-221c-4647-91e6-28c5492e0e40" />
 
