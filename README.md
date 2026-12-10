@@ -116,6 +116,10 @@ $$\color{#9e48ff}\Large\textsf{People i have friended / Acquaintances / Less clo
 </p>
 
 <p <p align="center">
+  <a href="https://github.com/pwn-y"><b> Travis Hi! </b></a>
+</p>
+
+<p <p align="center">
   <a href="https://github.com/chanceforgotdebtt"><b> Elifi ! </b></a>
 </p>
 
