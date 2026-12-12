@@ -26,7 +26,7 @@ $$\color{#e1bef7}\Large\textsf{Double of my fictionkins PLEASE DNI, Iwec at all 
 $$\color{#e1bef7}\Large\textsf{Basically ALWAYS offtab, Please Whisper to interact Unless i have a type of 'DNI' on}$$ <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/1dc2d049-2e82-45a1-9b3b-1f5fddb0a058" />
 $$\color{#e1bef7}\Large\textsf{We love matching skins from our fandoms, Match skins w us !! it makes us happy!}$$
 $$\color{#470084}\Large\textsf{I struggle with approaching first and messaging first, But if we get comfortable enough we will talk way often.}$$
-$$\color{#470084}\Large\textsf{Taking inspo from anything is a heavy no UNLESS you ask or are close to us already then it's okay!!}$$
+$$\color{#470084}\Large\textsf{Copying anything or inspo is NOT allowed by us unless you ask, EVEN if you think you are close please just ASK first. Unless you are Gabe, Trigger, Mellow. <3 those 3 can freely take inspo or even copy }$$
 <img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/fd90decd-9f76-4c81-9962-2cc241e24fb6" />
 $$\color{#470084}\Large\textsf{Please don't assume you're close to us or etc, Instead if you want to know for some reason JUST ASK!}$$ <img width="60" height="20" alt="image" src="https://github.com/user-attachments/assets/6d498185-f49c-4308-b541-87f29a7c8acd" />
 $$\color{#470084}\Large\textsf{We LOVE cuddling PLEASE Cover n Cuddle us !! We really love it!! No need to ever ask !! It's encouraged !}$$
