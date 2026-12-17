@@ -87,13 +87,6 @@ $$\color{#8b00ff}\Large\textsf{I LOVE YOU MY CLOSE FRIENDS / FRIENDS I TALK / SI
 </p>
 
 
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/d7bcc4da-486c-4930-93ff-f655b0251a78" />
-
-<p <p align="center">
-  <a href="https://github.com/kittydummy"><b> That fricking vampire we hate /NSRS/ HIII EVAN!! LOVE YOU ! /P </b></a>
-</p>
-
-
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/a1ce749d-e90b-4345-bfd7-4ec750b16df9" />
 
 <p <p align="center">
